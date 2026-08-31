@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.EchoProof" parent="android:Theme.Material.NoActionBar">
+        <item name="android:statusBarColor">#131315</item>
+        <item name="android:navigationBarColor">#1F1F21</item>
+        <item name="android:windowBackground">#131315</item>
+    </style>
+</resources>

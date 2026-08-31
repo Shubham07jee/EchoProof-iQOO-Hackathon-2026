@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "988148173310",
+    "firebase_url": "https://echoproof-51437-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "echoproof-51437",
+    "storage_bucket": "echoproof-51437.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:988148173310:android:d0d8687c97c78717e698af",
+        "android_client_info": {
+          "package_name": "com.example.echoproof"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "988148173310-cfj642c7g8j2appfadgd5gi36blu6q89.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.echoproof",
+            "certificate_hash": "410d3aef0cea13ac01d089260cfb5c651cd6ded6"
+          }
+        },
+        {
+          "client_id": "988148173310-9i6vrm4ik4q4kqqofs9vdkap836q1su5.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBCpBqgPICla0TsJ_EO3IUMgPVND-ivm0I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "988148173310-9i6vrm4ik4q4kqqofs9vdkap836q1su5.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

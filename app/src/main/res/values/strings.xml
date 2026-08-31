@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">EchoProof</string>
+    <string name="witness_mode_active">Witness Mode Active</string>
+    <string name="watching_for_events">Watching for significant events</string>
+    <string name="incident_detected">Incident Detected</string>
+    <string name="auto_evidence_mode">Auto Evidence Mode - ACTIVE</string>
+    <string name="im_safe">I\'M SAFE</string>
+    <string name="emergency_call">Emergency Call</string>
+    <string name="share_location">Share Location</string>
+    <string name="notify_emergency_contact">Notify Emergency Contact</string>
+    <string name="privacy_protected">PRIVACY PROTECTED</string>
+    <string name="privacy_subtitle">Your phone remembers events, not conversations.</string>
+    <string name="evidence_vault">Evidence Vault</string>
+    <string name="evidence_vault_subtitle">Secure, immutable log of all detected incidents.</string>
+</resources>

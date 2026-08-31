@@ -1,0 +1,28 @@
+# Gradle
+.gradle/
+
+# Android Studio
+.idea/
+
+# Local machine configuration
+local.properties
+
+# Build output
+build/
+**/build/
+
+# Android captures
+captures/
+
+# Native build files
+.externalNativeBuild/
+.cxx/
+
+# Downloaded Android platform tools
+platform-tools-latest-windows/
+
+# Temporary/unrelated Image files
+Image *.jpeg
+Image *.png
+Image *.html
+Image *.markdown
