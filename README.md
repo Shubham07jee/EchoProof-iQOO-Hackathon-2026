@@ -53,12 +53,6 @@ Verification
 
 (https://github.com/Shubham07jee/EchoProof-iQOO-Hackathon-2026/releases/tag/v1.0.0)
 
- 📸 Screenshots
-
-| Home                          | Event Detection                                     | Verification                                  |
-| ----------------------------- | --------------------------------------------------- | --------------------------------------------- |
-| ![Home](screenshots/home.png) | ![Event Detection](screenshots/event-detection.png) | ![Verification](screenshots/verification.png) |
-
 ---
 
 ## 🛠️ Technology
